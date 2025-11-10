@@ -1,0 +1,20 @@
+<!-- [P357]トップページのテンプレート -->
+
+
+<!-- ベーステンプレートを適応する -->
+{% extends 'base.html' %}
+<!-- ヘッダー情報のページタイトルを設定する -->
+{% block title %}Photo Gallery{% endblock %}
+
+    {% block contents %}
+
+    <!-- タイトルテーブルの組み込み -->
+    {% include "photo_title.html" %}
+
+    <!-- 投稿テンプレートの組み込み -->
+    {% include "photo_list.html" %}
+
+    <!-- ページネーションの組み込み -->
+    {% include "pagination.html" %}
+
+    {% endblock %}

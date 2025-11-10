@@ -1,0 +1,21 @@
+<!-- [P394]ログアウトページのテンプレート -->
+
+
+<!-- ベーステンプレートを適応する -->
+{% extends 'base.html' %}
+<!-- ヘッダー情報のページタイトルを設定する -->
+{% block title %}Log out{% endblock %}
+
+        {% block contents %}
+        <!-- Bootstrapのグリッドシステム -->
+        <div class="now">
+            <!-- 列の左右に余白offset-4を入れる
+                 列の上下パディングはpy-4 -->
+            <div class="col offset-4 py-4">
+
+            <h3>ログアウトしました</h3>
+            <!-- トップページのリンクテキスト -->
+            <p><a href="{% url 'photo:index' %}">トップページへ</a></p>
+            </div>
+        </div>
+        {% endblock %}
